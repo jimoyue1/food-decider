@@ -1,0 +1,22 @@
+{
+  "name": "纠结食堂 · 食物决策器",
+  "short_name": "纠结食堂",
+  "description": "专治选择困难症！3秒帮你决定吃什么",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F0",
+  "theme_color": "#FF8C42",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

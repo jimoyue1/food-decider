@@ -1,0 +1,14 @@
+node_modules
+dist
+android
+.gradle
+.capacitor
+*.apk
+!public/app-release.apk
+*.ap_
+*.aab
+local.properties
+.idea
+*.iml
+.DS_Store
+Thumbs.db
