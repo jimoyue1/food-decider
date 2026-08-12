@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/',
+  base: '/food-decider/',
   plugins: [react(), tailwindcss()],
   server: { host: true, port: 5174 },
   build: { outDir: 'dist', assetsDir: 'assets' },
